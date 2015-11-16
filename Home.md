@@ -54,7 +54,6 @@
 
 # Configuration
 
-First Header  | Second Header
-------------- | -------------
-Content Cell  | Content Cell
-Content Cell  | Content Cell
+Sl. No.  | Property  | Type    | Default | Description
+-------- | ----------| ------- |---------|------------
+1        | tarClass  | string | “text” | The value of this property is the Class Name used in the HTML elements           where the Font resize occurs.
